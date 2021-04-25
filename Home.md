@@ -1,3 +1,10 @@
+25/4 2021
+Första inlämning! Jag lyckades få till det mesta kring slutet, har ett fungerande inloggningsystem med PWDigest. Kan även skapa, ändra och ta bort ens egna bloggar som man även kan se om man loggar in. Har i nuläget 1 en till många relation men saknar tyvär är relationstabell. Jag hoppas att jag kan få lite feedback på det jag har en så länge men också att jag får reda på vad som ska göras härnäst. I nuläget är det som måste göras följande:
+* Yardoc
+* Motstånd mot hackningsförsök (cooldown/timeout)
+* En relationstabell och en till "en till många" relation
+* Möjligtvis nån css
+
 15/4 2021
 Nu har jag fixat så att jag selectar rätt element i rätt tabeller i min databas. Jag har lärt mig om inner join och kan nu SQL syntax relativt bra. Gällande den råa kodningen gjorde jag inte några märkvärdiga framsteg, men desto vanare jag blir med ämnet och dess syntax desto snabbare kommer det gå när jag sätter mig ner under veckan och jobbar på under en längre session. Nästa tillfälle blir det att göra klart första sidan helt och hållet och hela inloggningssystem. Tillfället efter det ska allt bli klart förrutom möjligtvis några mindre detaljer som css, dokumentation, lösenordskryptering, CRUD, etc.
 
